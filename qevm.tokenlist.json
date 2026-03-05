@@ -1,6 +1,6 @@
 {
   "name": "QuantumEVM Tokens",
-  "logoURI": "https://raw.githubusercontent.com/k0oda/quantumevm-static/master/assets/asset_QEVM.svg",
+  "logoURI": "https://raw.githubusercontent.com/k0oda/quantumevm-static/main/assets/asset_QEVM.svg",
   "keywords": ["quantumevm", "qevm"],
   "timestamp": "2026-03-06T20:37:00.000+00:00",
   "tokens": [
@@ -10,7 +10,7 @@
       "name": "QuantumEVM",
       "symbol": "QEVM",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/k0oda/quantumevm-static/master/assets/asset_QEVM.svg"
+      "logoURI": "https://raw.githubusercontent.com/k0oda/quantumevm-static/main/assets/asset_QEVM.svg"
     }
     {
       "chainId": 255,
@@ -18,7 +18,7 @@
       "name": "Poseidon QuantumEVM",
       "symbol": "pQEVM",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/k0oda/quantumevm-static/master/assets/asset_QEVM.svg"
+      "logoURI": "https://raw.githubusercontent.com/k0oda/quantumevm-static/main/assets/asset_QEVM.svg"
     }
   ],
   "version": {
